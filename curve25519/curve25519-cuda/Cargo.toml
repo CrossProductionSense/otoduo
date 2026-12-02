@@ -1,0 +1,24 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "solana-curve25519-cuda"
+version = "0.2.0"
+edition = "2024"
+authors = { workspace = true }
+repository = { workspace = true }
+homepage = { workspace = true }
+license = { workspace = true }
+
+[dependencies]
+solana-ed25519.workspace = true
+rayon.workspace = true
+
+[build-dependencies]
+cc.workspace = true
+which.workspace = true
+
+[dev-dependencies]
+criterion.workspace = true
+
+[[bench]]
+name = "msm"
+harness = false
